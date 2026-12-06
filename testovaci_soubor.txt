@@ -1,0 +1,2 @@
+testovaci_soubor.txt
+Zdroj: https://www.itnetwork.cz/programovani/git/git-vzdaleny-repositar-prace-s-repositarem
